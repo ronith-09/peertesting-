@@ -1,0 +1,20 @@
+{
+  "package_type": "BANK_CHAINCODE_PACKAGE",
+  "bank_id": "ABC",
+  "msp_id": "ABCMSP",
+  "peer_host": "peer0.abc.example.com",
+  "peer_port": 13051,
+  "channel_name": "betweennetwork",
+  "orderer_address": "192.168.0.106:18050",
+  "orderer_ca": "config/orderer-ca.pem",
+  "cc_name": "participant",
+  "cc_version": "1.0",
+  "cc_sequence": "1",
+  "cc_label": "participant_chaincode_1",
+  "cc_lang": "golang",
+  "cc_end_policy": "OR('BetweenMSP.peer')",
+  "chaincode_package_file": "chaincode/participant_chaincode_1.tar.gz",
+  "package_id_file": "generated/chaincode-package-id.txt",
+  "status_callback_url": "http://192.168.0.106:3000/chaincode-package/status-callback",
+  "generated_at": "2026-06-06T20:23:51.960Z"
+}

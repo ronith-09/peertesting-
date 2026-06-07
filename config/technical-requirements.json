@@ -1,0 +1,29 @@
+{
+  "requiredPublicDetails": [
+    "bankId",
+    "orgName",
+    "mspId",
+    "orgDomain",
+    "channelName",
+    "peerName",
+    "adminPublicCert",
+    "peerPublicCert",
+    "tlsPublicCertOrFingerprint",
+    "adminCertSha256",
+    "peerCertSha256",
+    "tlsCertSha256",
+    "publicKeyHash",
+    "peerHost",
+    "peerPort",
+    "chaincodePort",
+    "operationsPort",
+    "dockerNetwork"
+  ],
+  "forbidden": [
+    "adminPrivateKey",
+    "peerPrivateKey",
+    "tlsPrivateKey",
+    "walletPrivateKey",
+    "bankPasswords"
+  ]
+}

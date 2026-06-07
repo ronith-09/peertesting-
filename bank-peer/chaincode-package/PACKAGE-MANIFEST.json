@@ -1,0 +1,33 @@
+{
+  "package_type": "BANK_CHAINCODE_PACKAGE",
+  "package_stage": "AFTER_BANK_PEER_JOINED_CHANNEL",
+  "contains_private_keys": false,
+  "bank_id": "ABC",
+  "msp_id": "ABCMSP",
+  "channel_name": "betweennetwork",
+  "files": [
+    ".env",
+    "PACKAGE-MANIFEST.json",
+    "CHAINCODE-MANIFEST.json",
+    "chaincode/participant_chaincode_1.tar.gz",
+    "install-chaincode.sh",
+    "approve-chaincode.sh",
+    "check-chaincode-readiness.sh",
+    "query-committed-chaincode.sh",
+    "README.md",
+    "config/orderer-ca.pem",
+    "generated/"
+  ],
+  "scripts": [
+    "install-chaincode.sh",
+    "approve-chaincode.sh",
+    "check-chaincode-readiness.sh",
+    "query-committed-chaincode.sh"
+  ],
+  "data_sources": [
+    ".env",
+    "PACKAGE-MANIFEST.json",
+    "CHAINCODE-MANIFEST.json",
+    "backend DB values"
+  ]
+}

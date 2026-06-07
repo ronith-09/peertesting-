@@ -1,0 +1,5 @@
+peerName: peer0
+peerHost: peer0.<bank-domain>
+peerPort: 13051
+chaincodePort: 13052
+operationsPort: 9449

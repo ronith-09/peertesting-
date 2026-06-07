@@ -1,0 +1,44 @@
+{
+  "package_type": "TECHNICAL_ONBOARDING_KIT_BANK_PEER_RUNTIME",
+  "package_stage": "AFTER_MSP_ADDED_TO_CHANNEL",
+  "contains_private_keys": "uses_parent_technical_kit_crypto",
+  "channel_name": "betweennetwork",
+  "runtime_folder": "bank-peer",
+  "crypto_source": "../crypto",
+  "files": [
+    "docker-compose.yml",
+    "setup-bank-crypto.sh",
+    "show-required-details.sh",
+    "validate-bank-config.sh",
+    "start-bank-peer.sh",
+    "join-bank-peer.sh",
+    "stop-bank-peer.sh",
+    "README.md",
+    "BANK-RUNBOOK.md",
+    "PACKAGE-MANIFEST.json",
+    "config/orderer-ca.pem",
+    "config/connection-profile.json",
+    "config/betweennetwork.block",
+    "../crypto/admin-msp/",
+    "../crypto/msp/",
+    "../crypto/tls/"
+  ],
+  "scripts": [
+    "setup-bank-crypto.sh",
+    "show-required-details.sh",
+    "validate-bank-config.sh",
+    "start-bank-peer.sh",
+    "join-bank-peer.sh",
+    "stop-bank-peer.sh"
+  ],
+  "config": [
+    "config/orderer-ca.pem",
+    "config/connection-profile.json",
+    "config/betweennetwork.block"
+  ],
+  "crypto_mounts": {
+    "../crypto/msp": "/etc/hyperledger/fabric/msp",
+    "../crypto/admin-msp": "/etc/hyperledger/fabric/admin-msp",
+    "../crypto/tls": "/etc/hyperledger/fabric/tls"
+  }
+}
