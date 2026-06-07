@@ -1,0 +1,1 @@
+peer binary not found in PATH. Install Hyperledger Fabric binaries or add peer to PATH.
